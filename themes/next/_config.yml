@@ -295,7 +295,7 @@ related_posts:
 # Easily browse and edit blog source code online.
 post_edit:
   enable: true
-  url: https://github.com/alexw914/hexo-blog/tree/main/source/_posts/ # Link for view source
+  url: https://github.com/alexw914/HexoBlog/tree/main/source/_posts/ # Link for view source
   #url: https://github.com/user-name/repo-name/edit/branch-name/subdirectory-name/ # Link for fork & edit
 
 # Show previous post and next post in post footer if exists
@@ -411,7 +411,7 @@ bookmark:
 # `Follow me on GitHub` banner in the top-right corner.
 github_banner:
   enable: true
-  permalink: https://github.com/alexw914/hexo-blog
+  permalink: https://github.com/alexw914/HexoBlog
 
 
 # ---------------------------------------------------------------
