@@ -9,9 +9,11 @@ toc:
 ---
 
 <div class="blog-home" lang="en">
-<header aria-labelledby="introduction">
-  <h2 id="introduction">Introduction</h2>
-  <p class="blog-home-greeting">Hi, I’m Alex</p>
+<header>
+  <div class="blog-home-links blog-home-intro">
+    <h1>Hi, I’m Alex</h1>
+    <a class="blog-home-button" href="/categories/">Browse articles</a>
+  </div>
   <ul class="blog-home-summary" role="list">
     <li><span aria-hidden="true">📍</span> <strong>Based in</strong> Nanjing, China</li>
     <li><span aria-hidden="true">🎯</span> <strong>Focus</strong> Computer vision and large language models (LLMs)</li>
@@ -19,12 +21,8 @@ toc:
     <li><span aria-hidden="true">🛠️</span> <strong>Stack</strong> C++, Python, PyTorch, TensorRT, RKNN, vLLM, and CUDA</li>
     <li><span aria-hidden="true">🔍</span> <strong>Interests</strong> Edge AI, efficient model serving, and open-source development</li>
   </ul>
-  <nav class="blog-home-links" aria-label="Homepage navigation">
-    <a class="blog-home-button" href="/categories/">Browse articles</a>
-  </nav>
 </header>
-<section aria-labelledby="github-stats">
-  <h2 id="github-stats">GitHub</h2>
+<section aria-label="GitHub">
   <div class="blog-home-links blog-home-stats">
     <a href="https://github.com/alexw914">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexw914&amp;theme=github" alt="Alex’s GitHub activity statistics" width="289" height="170" loading="lazy">
