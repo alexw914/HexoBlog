@@ -26,10 +26,10 @@ toc:
   <h2 id="github-stats">GitHub activity</h2>
   <div class="blog-home-links blog-home-stats">
     <a href="https://github.com/alexw914">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexw914&amp;theme=github" alt="Alex’s GitHub activity statistics" width="340" height="180" loading="lazy">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexw914&amp;theme=github" alt="Alex’s GitHub activity statistics" width="289" height="170" loading="lazy">
     </a>
     <a href="https://github.com/alexw914?tab=repositories">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alexw914&amp;theme=github" alt="Alex’s GitHub repositories by primary language" width="340" height="180" loading="lazy">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alexw914&amp;theme=github" alt="Alex’s GitHub repositories by primary language" width="289" height="170" loading="lazy">
     </a>
   </div>
   <div class="blog-home-grid">
