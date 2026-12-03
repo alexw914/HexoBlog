@@ -46,8 +46,8 @@ toc:
       <p>A Python toolkit for quantization-aware distillation built on NVIDIA Model Optimizer.</p>
     </article>
   </div>
-  <h3>Daily contributions</h3>
-  <div class="blog-home-stats">
+  <div class="blog-home-stats blog-home-contributions">
+    <h3>Daily contributions</h3>
     <a href="https://github.com/alexw914#contribution-graph">
       <img src="https://ghchart.rshah.org/215c40/alexw914" alt="Alex’s daily GitHub contributions over the past year" width="663" height="104" loading="lazy">
     </a>
