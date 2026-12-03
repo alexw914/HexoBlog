@@ -27,35 +27,32 @@ body
 .site-overview-wrap
   font-family: var(--card-font)
 
-.blog-home h1,
-.blog-home-summary
-  font-family: var(--card-font)
-  font-weight: 400
-
 .blog-home h1
   border: 0
-  border-bottom: 1px solid var(--blog-rule)
-  color: var(--text-color)
-  font-size: clamp(2.35rem, 5vw, 4.25rem)
-  line-height: 1.15
-  margin: 0 0 1.5rem
-  overflow-wrap: anywhere
-  padding-bottom: 1.25rem
+  font: 400 clamp(2.35rem, 5vw, 4.25rem)/1.15 var(--card-font)
+  margin: 0 0 1rem
 
-.blog-home-summary,
-.blog-home-media
+.blog-home
+  font-size: 1rem
+  line-height: 1.75
+
+  section
+    border-top: 1px solid var(--blog-rule)
+    margin-top: 2rem
+
+  section h2
+    border: 0
+    margin: 1.25rem 0 .75rem
+
+.blog-home-intro p
+  font-size: 1.125rem
+  max-width: 42rem
+
+.blog-home-links
+  align-items: center
   display: flex
   flex-wrap: wrap
-  gap: .8rem 1.25rem
-
-.blog-home-summary
-  align-items: center
-  font-size: 1.125rem
-  justify-content: space-between
-
-.blog-home-summary ul
-  margin: 0
-  padding-left: 1.25rem
+  gap: .75rem 1.25rem
 
 .blog-home .blog-home-button
   background: var(--blog-accent)
@@ -69,15 +66,24 @@ body
 .blog-home .blog-home-button:hover
   text-decoration: underline
 
-.blog-home-media
-  align-items: flex-start
-  margin-top: 1.5rem
+.blog-home-grid
+  display: grid
+  gap: .85rem
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr))
 
-.blog-home-media img
-  display: block
-  height: auto
-  margin: 0
-  max-width: 100%
+  article
+    background: var(--card-surface)
+    border: 1px solid var(--blog-rule)
+    border-radius: .6rem
+    padding: 1rem 1.15rem
+
+  h3
+    font-size: 1.125rem
+    margin: 0 0 .4rem
+    overflow-wrap: anywhere
+
+  p
+    margin: 0
 
 ul.category-cards
   align-items: start

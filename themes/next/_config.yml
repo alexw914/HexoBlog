@@ -157,7 +157,6 @@ site_state: false
 # Value before `||` delimiter is the target permalink, value after `||` delimiter is the name of Font Awesome icon.
 social:
   GitHub: https://github.com/alexw914 || fab fa-github
-  E-Mail: mailto:lwu914@icloud.com || fa fa-envelope
   Twitter: https://x.com/lwu914 || fab fa-twitter
   YouTube: https://www.youtube.com || fab fa-youtube
   Weibo: https://weibo.com || fab fa-weibo
