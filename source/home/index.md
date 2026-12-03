@@ -24,7 +24,7 @@ toc:
   </nav>
 </header>
 <section aria-labelledby="github-stats">
-  <h2 id="github-stats">GitHub activity</h2>
+  <h2 id="github-stats">GitHub</h2>
   <div class="blog-home-links blog-home-stats">
     <a href="https://github.com/alexw914">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexw914&amp;theme=github" alt="Alex’s GitHub activity statistics" width="289" height="170" loading="lazy">
