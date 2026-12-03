@@ -15,7 +15,6 @@ toc:
   <p>I work mainly in C++ and Python, using PyTorch and ONNX for model export, TensorRT, RKNN, and CANN for vision deployment, and vLLM for LLM serving. I use PTQ and QAT to balance accuracy and latency, and CUDA, ARM NEON, and OpenMP for performance tuning.</p>
   <nav class="blog-home-links" aria-label="Homepage navigation">
     <a class="blog-home-button" href="/categories/">Browse articles</a>
-    <a href="https://github.com/alexw914">GitHub</a>
   </nav>
 </header>
 <section aria-labelledby="github-stats">
