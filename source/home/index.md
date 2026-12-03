@@ -1,63 +1,74 @@
 ---
-title: 首页
+title: Home
 date: 2025-07-19 19:16:01
-lang: zh-CN
+lang: en
 header: false
 comments: false
 toc:
   enable: false
 ---
 
-<div class="blog-home">
+<div class="blog-home" lang="en">
 <header class="blog-home-intro">
-  <h1>你好，我是 Alex</h1>
-  <p>我用 C++ 和 Python 做模型部署与推理优化，主要关注端侧视觉和实时视频分析。我喜欢把模型接入完整的处理链路，再通过性能测试找出解码、前后处理和推理各自的瓶颈。</p>
-  <nav class="blog-home-links" aria-label="首页导航">
-    <a class="blog-home-button" href="/categories/">浏览技术笔记</a>
-    <a href="#projects">查看开源项目</a>
+  <h1>Hi, I’m Alex</h1>
+  <p>I’m an algorithm engineer based in Shanghai, China. I bring computer vision models and large language models (LLMs) into production, with a focus on inference runtimes, quantization, and kernel optimization.</p>
+  <nav class="blog-home-links" aria-label="Homepage navigation">
+    <a class="blog-home-button" href="/categories/">Browse technical notes</a>
+    <a href="#projects">Explore open source</a>
     <a href="https://github.com/alexw914">GitHub</a>
   </nav>
 </header>
 <section aria-labelledby="engineering">
-  <h2 id="engineering">工程实践</h2>
+  <h2 id="engineering">Engineering</h2>
   <div class="blog-home-grid">
     <article>
-      <h3>多路视频分析与异构推理</h3>
-      <p>在 C++ 视频分析 SDK 中接入 TensorRT、RKNN 和 CANN 推理后端，通过复用推理实例与缓冲区，减少多路并发下的重复分配和延迟波动。</p>
+      <h3>Inference runtimes and deployment</h3>
+      <p>I use C++ and Python with PyTorch and ONNX, and work with TensorRT, RKNN, and CANN for vision deployment. For LLM serving, I explore how vLLM schedules and executes inference.</p>
     </article>
     <article>
-      <h3>端侧量化与算子优化</h3>
-      <p>在 RK3588 上部署检测、分类和关键点模型，评估量化对精度和推理耗时的影响，也用 NEON 和 OpenMP 优化过点云处理流程。</p>
+      <h3>Quantization and kernel optimization</h3>
+      <p>I use PTQ and QAT to balance model accuracy and inference latency, and use CUDA, ARM NEON, and OpenMP to optimize kernels and processing pipelines.</p>
     </article>
   </div>
 </section>
 <section aria-labelledby="projects">
-  <h2 id="projects">开源项目</h2>
+  <h2 id="projects">Open-source projects</h2>
   <div class="blog-home-grid">
     <article>
       <h3><a href="https://github.com/alexw914/RK_VideoPipe">RK_VideoPipe</a></h3>
-      <p>面向瑞芯微平台的 C++ 实时视频分析示例。基于 VideoPipe 将视频输入、YOLO 检测、目标跟踪、RTMPose 姿态估计和画面叠加串成可组合的流水线。</p>
+      <p>A C++ real-time video pipeline for Rockchip devices, with YOLO detection, object tracking, and RTMPose pose estimation.</p>
     </article>
     <article>
       <h3><a href="https://github.com/alexw914/ASVspoof_CM">ASVspoof_CM</a></h3>
-      <p>基于 PyTorch 和 SpeechBrain 的伪造语音检测实验，涵盖 ASVspoof 2021 的 LA 与 DF 任务，记录 ResNet 和 ECAPA-TDNN 的训练与评估。</p>
+      <p>Speech spoofing detection experiments for ASVspoof 2021 LA and DF using PyTorch and SpeechBrain.</p>
     </article>
     <article>
       <h3><a href="https://github.com/alexw914/SASVC">SASVC</a></h3>
-      <p>将说话人验证与伪造语音检测结合，比较分数融合、嵌入融合和多任务学习三种方法。</p>
+      <p>Spoofing-aware speaker verification using score fusion, embedding fusion, and multitask learning.</p>
     </article>
     <article>
       <h3><a href="https://github.com/alexw914/ASVspoof2021-ECAPA-TDNN">ASVspoof2021-ECAPA-TDNN</a></h3>
-      <p>针对 ASVspoof 2021 LA 任务的 ECAPA-TDNN 实验，提供 LFCC 特征提取、训练和 EER、min-tDCF 评估流程。</p>
+      <p>An ECAPA-TDNN baseline for ASVspoof 2021 LA with LFCC feature extraction, training, and evaluation.</p>
     </article>
   </div>
 </section>
+<section aria-labelledby="github-stats">
+  <h2 id="github-stats">GitHub activity</h2>
+  <div class="blog-home-links blog-home-stats">
+    <a href="https://github.com/alexw914">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alexw914&amp;theme=github" alt="Alex’s GitHub activity statistics" width="340" height="180" loading="lazy">
+    </a>
+    <a href="https://github.com/alexw914?tab=repositories">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alexw914&amp;theme=github" alt="Alex’s GitHub repositories by primary language" width="340" height="180" loading="lazy">
+    </a>
+  </div>
+</section>
 <section aria-labelledby="notes">
-  <h2 id="notes">技术笔记</h2>
+  <h2 id="notes">Technical notes</h2>
   <ul>
-    <li><a href="/2025/08/03/YOLOV8%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E4%B8%8E%E5%90%8E%E5%A4%84%E7%90%86/">YOLOv8 系列模型部署与后处理</a>。梳理检测、分割、姿态估计和旋转框模型的输出与后处理。</li>
-    <li><a href="/2026/11/26/PTQ%E3%80%81QAT%E4%B8%8EQAD%E5%88%86%E6%9E%90%E5%AE%9E%E9%AA%8C/">PTQ、QAT 与 QAD 对比实验</a>。对比分类和检测任务中的量化结果。</li>
-    <li><a href="/2026/11/26/vllm%E6%89%A7%E8%A1%8C%E5%BC%95%E6%93%8E/">vLLM 执行引擎</a>。记录执行引擎的结构和推理流程。</li>
+    <li><a href="/2025/08/03/YOLOV8%E7%B3%BB%E5%88%97%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E4%B8%8E%E5%90%8E%E5%A4%84%E7%90%86/">YOLOv8 deployment and post-processing</a> for detection, segmentation, pose estimation, and rotated boxes.</li>
+    <li><a href="/2026/11/26/PTQ%E3%80%81QAT%E4%B8%8EQAD%E5%88%86%E6%9E%90%E5%AE%9E%E9%AA%8C/">PTQ, QAT, and QAD experiments</a> on classification and detection.</li>
+    <li><a href="/2026/11/26/vllm%E6%89%A7%E8%A1%8C%E5%BC%95%E6%93%8E/">Inside the vLLM execution engine</a> and its inference workflow.</li>
   </ul>
 </section>
 </div>
