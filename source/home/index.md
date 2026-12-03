@@ -16,7 +16,7 @@ toc:
   </div>
   <ul class="blog-home-summary" role="list">
     <li><span aria-hidden="true">📍</span> <strong>Based in</strong> Nanjing, China</li>
-    <li><span aria-hidden="true">🎯</span> <strong>Focus</strong> Computer vision and large language models (LLMs)</li>
+    <li><span aria-hidden="true">🎯</span> <strong>Focus</strong> Engineering for CV &amp; LLMs, with a focus on model deployment and integration</li>
     <li><span aria-hidden="true">⚙️</span> <strong>Work</strong> Inference runtimes, model quantization, and kernel optimization</li>
     <li><span aria-hidden="true">🛠️</span> <strong>Stack</strong> C++, Python, PyTorch, TensorRT, RKNN, vLLM, and CUDA</li>
     <li><span aria-hidden="true">🔍</span> <strong>Interests</strong> Edge AI, efficient model serving, and open-source development</li>
