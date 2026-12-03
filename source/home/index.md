@@ -9,11 +9,12 @@ toc:
 ---
 
 <div class="blog-home" lang="en">
-<header class="blog-home-intro">
-  <h1>Hi, I’m Alex</h1>
+<header aria-labelledby="introduction">
+  <h2 id="introduction">Introduction</h2>
+  <p class="blog-home-greeting">Hi, I’m Alex</p>
   <ul class="blog-home-summary" role="list">
-    <li><span aria-hidden="true">📍</span> <strong>Based in</strong> Shanghai, China</li>
-    <li><span aria-hidden="true">🎯</span> <strong>Focus</strong> Production engineering for computer vision and large language models</li>
+    <li><span aria-hidden="true">📍</span> <strong>Based in</strong> Nanjing, China</li>
+    <li><span aria-hidden="true">🎯</span> <strong>Focus</strong> Computer vision and large language models (LLMs)</li>
     <li><span aria-hidden="true">⚙️</span> <strong>Work</strong> Inference runtimes, model quantization, and kernel optimization</li>
     <li><span aria-hidden="true">🛠️</span> <strong>Stack</strong> C++, Python, PyTorch, TensorRT, RKNN, vLLM, and CUDA</li>
     <li><span aria-hidden="true">🔍</span> <strong>Interests</strong> Edge AI, efficient model serving, and open-source development</li>
@@ -52,7 +53,7 @@ toc:
   </div>
   <div class="blog-home-stats blog-home-contributions">
     <a href="https://github.com/alexw914#contribution-graph">
-      <img src="https://ghchart.rshah.org/215c40/alexw914" alt="Alex’s daily GitHub contributions over the past year" width="663" height="104" loading="lazy">
+      <img src="https://ghchart.rshah.org/215c40/alexw914" alt="Alex’s daily GitHub contributions over the past year" width="742" height="116" loading="lazy">
     </a>
   </div>
 </section>
