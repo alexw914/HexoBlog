@@ -13,6 +13,7 @@ toc:
   <div class="blog-home-links blog-home-intro">
     <h1>Hi, I’m Alex</h1>
     <a class="blog-home-button" href="/categories/">Browse articles</a>
+    <a class="blog-home-button" href="/game/">Play Memory Game</a>
   </div>
   <ul class="blog-home-summary" role="list">
     <li><span aria-hidden="true">📍</span> <strong>Based in</strong> Nanjing, China</li>
