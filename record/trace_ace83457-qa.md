@@ -28,7 +28,7 @@
 
 **答（模型）**
 
-> 已按指定提交将 `game-playtest` 安装到项目的 `.agents/skills/game-playtest/`，并确认 SKILL.md 和 `agents/openai.yaml` 均已就位。下一轮即可调用该技能。
+> 已按指定提交将 `game-playtest` 安装到项目的 `.agents/skills/game-playtest/`，并确认 [SKILL.md](/Users/krisw/Desktop/GithubProjects/HexoBlog/.agents/skills/game-playtest/SKILL.md) 和 `agents/openai.yaml` 均已就位。下一轮即可调用该技能。
 >
 > 本次仅安装技能，未运行游戏试玩。
 
@@ -143,7 +143,7 @@
 
 **答（模型）**
 
-> 已创建 game-ui/SKILL.md。现有材料足够，Skill 直接引用项目源文件，无需额外配套文件。输入材料保持原样。
+> 已创建 [game-ui/SKILL.md](/Users/krisw/Desktop/GithubProjects/HexoBlog/game-ui/SKILL.md)。现有材料足够，Skill 直接引用项目源文件，无需额外配套文件。输入材料保持原样。
 >
 > - **可复用**：沿用博客字体和配色、半透明面板、可换行的控件分组、键盘焦点、减弱动效、状态反馈，以及本地音效和静音开关。
 > - **翻牌专属**：方形卡牌网格、6／8／12 对难度、两张牌计一步、翻错后 800 毫秒回盖，以及三种音效与翻牌事件的对应关系。新游戏按自身玩法选择布局和交互。
@@ -174,7 +174,7 @@
 >
 > 新游戏使用原生 HTML、CSS 和 JavaScript。用方向键或 WASD 移动，收集金色菱形得分，撞上红色障碍扣生命。游戏为单一难度，从 3 条生命开始。游玩时，棋盘外只显示时间、得分和生命；时间到或生命耗尽后进入结算，此时才显示「重开」。
 >
-> **使用的 Skill 文件**为项目根目录的 game-ui/SKILL.md 和 Ponytail 的 `SKILL.md`。你指定的 `.agents/skills/game-ui/SKILL.md` 不在工作区，因此使用了根目录已有的版本。两份 Skill 均保持原样。
+> **使用的 Skill 文件**为项目根目录的 [game-ui/SKILL.md](/Users/krisw/Desktop/GithubProjects/HexoBlog/game-ui/SKILL.md) 和 Ponytail 的 `SKILL.md`。你指定的 `.agents/skills/game-ui/SKILL.md` 不在工作区，因此使用了根目录已有的版本。两份 Skill 均保持原样。
 >
 > Hexo 构建通过，逻辑检查覆盖移动、收集、碰撞扣血、超时结算和重开。浏览器试玩留给你。
 
@@ -191,7 +191,7 @@
 >
 > [Dodge](http://127.0.0.1:4000/game/dodge/) 参考示例改成了深色网格场地、紫色障碍和青色能量碎片。障碍从场地边缘进入，随时间加快并加密；收集碎片得 10 分，撞击扣 1 条生命并获得短暂无敌。支持方向键、WASD 和按住场地移动。收集、撞击和结算各有独立的本地音效。
 >
-> 已更新 .agents/skills/game-ui/SKILL.md，记录了单一 Game 入口、页内游戏选择和共享喇叭开关，并修正了 Skill 移动后的文件引用。
+> 已更新 [.agents/skills/game-ui/SKILL.md](/Users/krisw/Desktop/GithubProjects/HexoBlog/.agents/skills/game-ui/SKILL.md)，记录了单一 Game 入口、页内游戏选择和共享喇叭开关，并修正了 Skill 移动后的文件引用。
 >
 > Hexo 构建通过，已验证生成页面、资源路径和核心玩法逻辑。浏览器试玩和实际听感留给你确认。
 
@@ -208,7 +208,7 @@
 > - **Memory**：Easy 保持 4×3；Normal 使用居中的 4×4 牌阵，并缩小卡牌，让多出的一行不会明显拉长棋盘。
 > - **Dodge**：满心和空心使用相同字号和固定宽度，扣血时 HUD 不会跳动。场地和遮罩改回站点绿系，保留紫色障碍和青色碎片的辨识度。
 >
-> 已更新 game-ui/SKILL.md。工具栏分隔、稳定的状态图标、随内容数量调整布局和沿用站点底色归入可复用规则；牌阵、计分和生命机制保留为各自游戏的示例。
+> 已更新 [game-ui/SKILL.md](/Users/krisw/Desktop/GithubProjects/HexoBlog/.agents/skills/game-ui/SKILL.md)。工具栏分隔、稳定的状态图标、随内容数量调整布局和沿用站点底色归入可复用规则；牌阵、计分和生命机制保留为各自游戏的示例。
 >
 > Hexo 构建通过，已检查生成样式、扣血时的图标状态，以及 Skill 的名称、描述和文件引用。浏览器试玩留给你，Skill 尚未在第三个游戏中验证。
 
@@ -220,7 +220,7 @@
 
 **答（模型）**
 
-> 已根据这几轮开发经验补充 game-ui/SKILL.md。
+> 已根据这几轮开发经验补充 [game-ui/SKILL.md](/Users/krisw/Desktop/GithubProjects/HexoBlog/.agents/skills/game-ui/SKILL.md)。
 >
 > - **视觉**：沿用博客字体、半透明浅绿面板和深绿场地。参考其他游戏时，大面积背景保持站点配色，用强调色区分道具、障碍和反馈。
 > - **布局**：侧栏保留单一 **Game** 入口。页内左上切换游戏、右上控制声音，横线下方才是游戏内容。卡牌数量变化时，联动调整牌阵、卡牌尺寸和棋盘总高度。
@@ -254,6 +254,6 @@
 
 > Game 界面已统一为英文。Dodge 的标题、玩法说明、按钮、状态栏、结算消息和无障碍标签均已翻译，Memory 原有内容已是英文。
 >
-> 本轮对话 Markdown 已导出，从 Dodge 碎片时限与拾取特效的优化请求开始记录。
+> [本轮对话 Markdown](/Users/krisw/Desktop/GithubProjects/HexoBlog/game-conversation.md) 已导出，从 Dodge 碎片时限与拾取特效的优化请求开始记录。
 >
 > Hexo 构建通过，已确认生成的游戏页面和脚本中没有中文文案。未进行浏览器试玩。
