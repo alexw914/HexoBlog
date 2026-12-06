@@ -35,22 +35,19 @@ body
   h1, h3
     font-family: inherit
 
-  section
+  section,
+  .blog-home-actions
     border-top: 1px solid var(--blog-rule)
     margin-top: 2rem
     padding-top: 1.25rem
 
 .blog-home-intro
-  justify-content: space-between
   margin-bottom: .75rem
 
   h1
     border: 0
     font-size: clamp(1.6rem, 4vw, 2rem)
     margin: 0
-
-  .blog-home-button
-    margin-inline-start: auto
 
 ul.blog-home-summary
   font-size: 1.25rem
@@ -63,6 +60,9 @@ ul.blog-home-summary
   display: flex
   flex-wrap: wrap
   gap: .75rem 1.25rem
+
+.blog-home-actions
+  justify-content: center
 
 .blog-home .blog-home-button
   background: var(--blog-accent)
